@@ -1,0 +1,8 @@
+interface:
+  display_name: "ChatGPT Session Safety"
+  short_description: "安全处理 ChatGPT 登录态与 token 请求"
+  brand_color: "#10A37F"
+  default_prompt: "Use $get-chatgpt-session to safely handle a ChatGPT session, cookie, access token, or backend API request."
+
+policy:
+  allow_implicit_invocation: true

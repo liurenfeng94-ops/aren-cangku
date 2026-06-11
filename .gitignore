@@ -1,0 +1,24 @@
+# Default deny: Codex home contains auth, sessions, logs, sqlite state, caches, and browser data.
+*
+
+# Keep the repository metadata and safety notes.
+!.gitignore
+!README-codex-git.md
+
+# Shareable Codex configuration. Do not add auth.json or session/history files.
+!config.toml
+!custom_model_catalog.json
+!deepseek_responses_proxy.py
+
+# Personal skills and skill symlinks. Built-in system skills and plugin caches stay local.
+!skills/
+skills/.DS_Store
+skills/.system/
+!skills/*
+!skills/*/
+!skills/*/SKILL.md
+!skills/*/agents/
+!skills/*/agents/**
+
+# macOS noise.
+.DS_Store
